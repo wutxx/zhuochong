@@ -4,26 +4,32 @@
 
 **[下载最新版本](https://github.com/wutxx/zhuochong/releases/latest)**　·　[所有版本](https://github.com/wutxx/zhuochong/releases)
 
+## v1.0.1 更新
+
+修复了 Windows 上猫咪的头、耳朵和身体有时只显示一部分的问题。兔崽子的尾巴变得更蓬松，三只猫也有了各自的跟随习惯。试着左右晃动鼠标逗它们，没耐心时，猫咪会趴下收起爪子，撇过脸再偷偷瞄你一眼。
+
+已经安装 v1.0.0 的用户可以在爪印或托盘菜单里点「检查更新…」，也可以直接下载下方的安装包。
+
 ## 下载与安装
 
 | 系统 | 下载安装包 | 启动与设置 |
 | --- | --- | --- |
-| macOS 13 及以上 · Apple 芯片 / Intel | [下载 Mac 版 v1.0.0](https://github.com/wutxx/zhuochong/releases/download/v1.0.0/ThreePaws-1.0.0-macOS.pkg) | 打开安装包，完成后从「应用程序」启动「三喵同桌」。点菜单栏的爪印。 |
-| Windows 10 / 11 · x64 / ARM64 | [下载 Windows 版 v1.0.0](https://github.com/wutxx/zhuochong/releases/download/v1.0.0/ThreePaws-1.0.0-Windows-Setup.exe) | 安装程序自动选择架构。启动后点任务栏通知区域的猫咪图标，也可以展开隐藏图标查找。 |
+| macOS 13 及以上 · Apple 芯片 / Intel | [下载 Mac 版 v1.0.1](https://github.com/wutxx/zhuochong/releases/download/v1.0.1/ThreePaws-1.0.1-macOS.pkg) | 打开安装包，完成后从「应用程序」启动「三喵同桌」。点菜单栏的爪印。 |
+| Windows 10 / 11 · x64 / ARM64 | [下载 Windows 版 v1.0.1](https://github.com/wutxx/zhuochong/releases/download/v1.0.1/ThreePaws-1.0.1-Windows-Setup.exe) | 安装程序自动选择架构。启动后点任务栏通知区域的猫咪图标，也可以展开隐藏图标查找。 |
 
 安装或更新前请先退出旧版本。Windows 版仅为当前用户安装，桌面快捷方式可选。两个版本都不会自动添加开机启动项。
 
-> 本版安装包没有发布者签名，Mac 版未经 Apple 公证。系统可能提示无法验证开发者或阻止打开。请从本仓库的 Releases 下载，可用 [SHA-256 校验文件](https://github.com/wutxx/zhuochong/releases/download/v1.0.0/SHA256SUMS.txt) 核对。请勿关闭系统安全防护。Windows 版已通过交叉编译、动画逻辑和安装包解包检查，尚未在 Windows 桌面实机安装测试。
+> 本版安装包没有发布者签名，Mac 版未经 Apple 公证。系统可能提示无法验证开发者或阻止打开。请从本仓库的 Releases 下载，可用 [SHA-256 校验文件](https://github.com/wutxx/zhuochong/releases/download/v1.0.1/SHA256SUMS.txt) 核对。请勿关闭系统安全防护。Windows 版已通过交叉编译、动画渲染和安装包解包检查，尚未在 Windows 桌面实机安装测试。
 
 ## 今天谁陪你
 
 在菜单中打开「切换猫咪」，一次选择一只，下次启动会记住你的选择。
 
-| 名字 | 怎么认 |
-| --- | --- |
-| 三千 | 棕灰色狸花，额头有深色 M 纹，尾巴一圈一圈的。 |
-| 兔崽子 | 长毛，蓬松的白围脖，橘色和棕色分在脸的两边。 |
-| 青梅 | 短毛三花，白鼻梁、深色眼罩，背上有橘黑色块。 |
+| 名字 | 怎么认 | 怎么互动 |
+| --- | --- | --- |
+| 三千 | 棕灰色狸花，额头有深色 M 纹，尾巴一圈一圈的。 | 最亲人，喜欢贴近指针，歪着头慢慢眨眼。 |
+| 兔崽子 | 长毛，白围脖和大尾巴都很蓬松，脸上有橘色和棕色的毛。 | 性子急，起跑快，等不及时会抬爪甩尾。 |
+| 青梅 | 短毛三花，白鼻梁、深色眼罩，背上有橘黑色块。 | 有点怕生，跟随时留点距离。把指针停到它身上，它会悄悄退一步。 |
 
 ## 试试这些动作
 
