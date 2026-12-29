@@ -4,22 +4,23 @@
 
 **[下载最新版本](https://github.com/wutxx/zhuochong/releases/latest)**　·　[所有版本](https://github.com/wutxx/zhuochong/releases)
 
-## v1.0.1 更新
+## v1.0.2 更新
 
-修复了 Windows 上猫咪的头、耳朵和身体有时只显示一部分的问题。兔崽子的尾巴变得更蓬松，三只猫也有了各自的跟随习惯。试着左右晃动鼠标逗它们，没耐心时，猫咪会趴下收起爪子，撇过脸再偷偷瞄你一眼。
+- **动作更连贯。** Windows 和 Mac 都会根据屏幕刷新率安排绘制。慢走、奔跑、转身和伸爪时，猫咪可以在两个像素之间平滑移动。坐下、趴着和梦里的雪景也有了更细腻的动作。
+- **断线可以续传。** 下载失败会自动重试，并在两个 GitHub 官方下载地址之间切换。如果提示进度已保存，下次检查更新并确认下载同一个包时，可以接着下。
 
-已经安装 v1.0.0 的用户可以在爪印或托盘菜单里点「检查更新…」，也可以直接下载下方的安装包。
+**旧版提示「下载中断」怎么办？** 请先用下表的链接手动下载一次，退出三喵同桌后安装 v1.0.2。新版下载器会在下次更新时生效。
 
 ## 下载与安装
 
 | 系统 | 下载安装包 | 启动与设置 |
 | --- | --- | --- |
-| macOS 13 及以上 · Apple 芯片 / Intel | [下载 Mac 版 v1.0.1](https://github.com/wutxx/zhuochong/releases/download/v1.0.1/ThreePaws-1.0.1-macOS.pkg) | 打开安装包，完成后从「应用程序」启动「三喵同桌」。点菜单栏的爪印。 |
-| Windows 10 / 11 · x64 / ARM64 | [下载 Windows 版 v1.0.1](https://github.com/wutxx/zhuochong/releases/download/v1.0.1/ThreePaws-1.0.1-Windows-Setup.exe) | 安装程序自动选择架构。启动后点任务栏通知区域的猫咪图标，也可以展开隐藏图标查找。 |
+| macOS 13 及以上 · Apple 芯片 / Intel | [下载 Mac 版 v1.0.2](https://github.com/wutxx/zhuochong/releases/download/v1.0.2/ThreePaws-1.0.2-macOS.pkg) | 打开安装包，完成后从「应用程序」启动「三喵同桌」。点菜单栏的爪印。 |
+| Windows 10 / 11 · x64 / ARM64 | [下载 Windows 版 v1.0.2](https://github.com/wutxx/zhuochong/releases/download/v1.0.2/ThreePaws-1.0.2-Windows-Setup.exe) | 安装程序自动选择架构。启动后点任务栏通知区域的猫咪图标，也可以展开隐藏图标查找。 |
 
 安装或更新前请先退出旧版本。Windows 版仅为当前用户安装，桌面快捷方式可选。两个版本都不会自动添加开机启动项。
 
-> 本版安装包没有发布者签名，Mac 版未经 Apple 公证。系统可能提示无法验证开发者或阻止打开。请从本仓库的 Releases 下载，可用 [SHA-256 校验文件](https://github.com/wutxx/zhuochong/releases/download/v1.0.1/SHA256SUMS.txt) 核对。请勿关闭系统安全防护。Windows 版已通过交叉编译、动画渲染和安装包解包检查，尚未在 Windows 桌面实机安装测试。
+> 本版安装包没有发布者签名，Mac 版未经 Apple 公证。系统可能提示无法验证开发者或阻止打开。请从本仓库的 Releases 下载，可用 [SHA-256 校验文件](https://github.com/wutxx/zhuochong/releases/download/v1.0.2/SHA256SUMS.txt) 核对。请勿关闭系统安全防护。Windows 版已通过交叉编译、动画渲染和安装包解包检查，尚未在 Windows 桌面实机安装测试。
 
 ## 今天谁陪你
 
@@ -48,7 +49,11 @@
 
 ## 更新与隐私
 
-点菜单里的「检查更新…」可查询 GitHub Releases 的最新正式版。「每天自动检查更新」默认关闭。发现新版本后，由你确认下载。校验通过后会打开安装包所在的文件夹，请退出三喵同桌，再双击安装包完成更新。
+点菜单里的「检查更新…」可查询 GitHub Releases 的最新正式版。「每天自动检查更新」默认关闭。发现新版本后，由你确认下载。
+
+- **查看进度**　Mac 点菜单栏的爪印，Windows 把鼠标停在托盘图标上或打开托盘菜单。
+- **安装更新**　下载完成后，应用会检查文件大小和 SHA-256，校验通过后打开所在文件夹。先退出三喵同桌，再双击安装包。
+- **下载失败**　可稍后再试。服务器不支持续传时会重新下载。如果改用浏览器下载，请用本次发布的 SHA-256 校验文件自行核对。
 
 桌宠在本机读取鼠标位置、按键状态和窗口位置。跟随和动画可离线运行，检查更新与下载时会连接 GitHub。鼠标轨迹、窗口内容和照片不会上传。
 
